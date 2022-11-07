@@ -1,3 +1,5 @@
+# VAMOS COMEÇAR!
+
 INTRODUÇÃO
 
 Esse projeto foi realizado em uma imersão de estudos para desenvolvimento de novas tecnologias, com o tema principal em e-Sports (Cenário competitivo de jogos eletrônicos), com foco principal de conseguir encontrar pessoas que que joguem o mesmo jogo e buscam evoluir em seu modo de jogo, criando novas estratégias e desenvolvendo novas habilidades em sua jogabilidade.
