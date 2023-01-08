@@ -19,11 +19,11 @@ Já nessa tela vemos o usuário cadastrando o anuncio em qual jogo ele pretende 
 
 E por fim o usuário recebe uma mensagem dizendo que o seu anúncio foi publicado com sucesso e sendo assim em breve ele encontrará o seu parceiro (neste caso uma comunidade) que ajude-o a evoluir, ou até quem sabe criar uma equipe própria de jogadores profissionais em e-Sports
 
-CONCLUSÃO
+### CONCLUSÃO
 
 O desafio foi lançado e esse projeto será então desenvolvido com melhorias e facilidades para o usuário final, e com intuito de estudar e desenvolver novas possibilidades e assim avançar cada vez mais em programação.
 
-LINGUAGENS UTILIZADAS
+### LINGUAGENS UTILIZADAS
 
 - Typescript
 - NodeJS
