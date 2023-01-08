@@ -1,11 +1,11 @@
 # VAMOS COMEÇAR!
 
-INTRODUÇÃO
+### INTRODUÇÃO
 
 Esse projeto foi realizado em uma imersão de estudos para desenvolvimento de novas tecnologias, com o tema principal em e-Sports (Cenário competitivo de jogos eletrônicos), com foco principal de conseguir encontrar pessoas que que joguem o mesmo jogo e buscam evoluir em seu modo de jogo, criando novas estratégias e desenvolvendo novas habilidades em sua jogabilidade.
 Entretanto minha missão com esse projeto em é evolui-lo um pouco mais, então eu pretendo fazer com que não só o usuário encontre alguém que possa ajuda-lo a melhorar, e sim uma comunidade inteira com os mesmos intuitos que ele.
 
-CAPTURAS DE TELA
+### CAPTURAS DE TELA
 
 ![Captura de tela 2022-11-07 200033](https://user-images.githubusercontent.com/36646219/200434203-010d42d2-9393-4fad-b36e-44f8bb358d2f.png)
 
